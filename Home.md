@@ -11,7 +11,7 @@ Both datasets are distributed into three subsets, a training subset intended for
 In Figure 1, the directory tree of both data sets is presented. In order to emphasis the differences between the data sets, we have presented the distribution of instances in each data set, according to Figure 2.
 
 Figure 1
-<p><img src="https://github.com/ajitaru/2020-LRRo_data_set/blob/master/img/directorytree.png" height="480" width="400"></p>
+<p><img src="https://github.com/ajitaru/2020-LRRo_data_set/blob/master/img/directorytree.png" height="480" width="460"></p>
 
 Figure 2
 ![](https://github.com/ajitaru/2020-LRRo_data_set/blob/master/img/samples_distrib.jpg)
@@ -20,7 +20,7 @@ The following videos represent the raw recordings used for generating the data s
 
 Video 1 LAB data set
 
-<p><img src="https://github.com/ajitaru/2020-LRRo_data_set/blob/master/videos/LAB_recordings.gif" height="480" width="360"></p>
+<p><img src="https://github.com/ajitaru/2020-LRRo_data_set/blob/master/videos/LAB_recordings.gif" height="480" width="460"></p>
 
 Video 2 WILD data set
 
