@@ -16,5 +16,11 @@ Figure 1
 Figure 2
 ![](https://github.com/ajitaru/2020-LRRo_data_set/blob/master/img/samples_distrib.jpg)
 
+The following videos represent the raw recordings used for generating the data set's classes.
+
+Video 1 LAB data set
+![](https://github.com/ajitaru/2020-LRRo_data_set/blob/master/videos/LAB_recordings.mp4)
+
+Video 2 WILD data set
 
 
