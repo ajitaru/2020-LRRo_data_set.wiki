@@ -19,9 +19,11 @@ Figure 2
 The following videos represent the raw recordings used for generating the data set's classes.
 
 Video 1 LAB data set
-![](https://github.com/ajitaru/2020-LRRo_data_set/blob/master/videos/LAB_recordings.gif)
+
+![image](https://github.com/ajitaru/2020-LRRo_data_set/blob/master/videos/LAB_recordings.gif)
 
 Video 2 WILD data set
-![](https://github.com/ajitaru/2020-LRRo_data_set/blob/master/videos/WILD_recordings.gif)
+
+![image](https://github.com/ajitaru/2020-LRRo_data_set/blob/master/videos/WILD_recordings.gif)
 
 
