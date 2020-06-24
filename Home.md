@@ -12,8 +12,9 @@ In Figure 1, the directory tree of both data sets is presented. In order to emph
 
 Figure 1
 <p><img src="https://github.com/ajitaru/2020-LRRo_data_set/blob/master/img/directorytree.png" height="640" width="480"></p>
+
 Figure 2
-![image](https://github.com/ajitaru/2020-LRRo_data_set/blob/master/img/samples_distrib.jpg)
+![](https://github.com/ajitaru/2020-LRRo_data_set/blob/master/img/samples_distrib.jpg)
 
 
 
