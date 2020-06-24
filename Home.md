@@ -20,11 +20,11 @@ The following videos represent the raw recordings used for generating the data s
 
 Video 1 LAB data set
 
-<p><img src="https://github.com/ajitaru/2020-LRRo_data_set/blob/master/videos/LAB_recordings.gif" height="480" width="240"></p>
+<p><img src="https://github.com/ajitaru/2020-LRRo_data_set/blob/master/videos/LAB_recordings.gif" height="480" width="360"></p>
 
 Video 2 WILD data set
 
-<p><img src="https://github.com/ajitaru/2020-LRRo_data_set/blob/master/videos/WILD_recordings.gif" height="480" width="240"></p>
+<p><img src="https://github.com/ajitaru/2020-LRRo_data_set/blob/master/videos/WILD_recordings.gif" height="480" width="360"></p>
 
 
 
