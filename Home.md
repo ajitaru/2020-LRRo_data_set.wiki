@@ -8,6 +8,7 @@ Andrei Cosmin Jitaru, Şeila Abdulamit, and Bogdan Ionescu. 2020. LRRo: A Lip Re
 
 Both datasets are distributed into three subsets, a training subset intended for training the models, a validation subset for validating and optimizing methods’ parameters, and a final testing subset for the actual evaluation.
 
+![](img/directorytree.png)
 
 
 
