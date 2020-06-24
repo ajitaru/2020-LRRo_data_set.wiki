@@ -8,8 +8,12 @@ Andrei Cosmin Jitaru, Şeila Abdulamit, and Bogdan Ionescu. 2020. LRRo: A Lip Re
 
 Both datasets are distributed into three subsets, a training subset intended for training the models, a validation subset for validating and optimizing methods’ parameters, and a final testing subset for the actual evaluation.
 
+In Figure 1, the directory tree of both data sets is presented. In order to emphasis the differences between the data sets, we have presented the distribution of instances in each data set, according to Figure 2.
+
+Figure 1
 ![image](https://github.com/ajitaru/2020-LRRo_data_set/blob/master/img/directorytree.png)
 
+Figure 2
 ![image](https://github.com/ajitaru/2020-LRRo_data_set/blob/master/img/samples_distrib.jpg)
 
 
