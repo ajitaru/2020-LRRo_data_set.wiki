@@ -11,8 +11,7 @@ Both datasets are distributed into three subsets, a training subset intended for
 In Figure 1, the directory tree of both data sets is presented. In order to emphasis the differences between the data sets, we have presented the distribution of instances in each data set, according to Figure 2.
 
 Figure 1
-<img src="https://github.com/ajitaru/2020-LRRo_data_set/blob/master/img/directorytree.png" height="100" width="80">
-
+<p><img src="https://github.com/ajitaru/2020-LRRo_data_set/blob/master/img/directorytree.png" height="640" width="480"></p>
 Figure 2
 ![image](https://github.com/ajitaru/2020-LRRo_data_set/blob/master/img/samples_distrib.jpg)
 
